@@ -1,7 +1,5 @@
-# Stoos 山脊线：从无车的村庄走到湖的上方
+# 走在湖面一千五百米之上的刀背：施托斯山脊徒步长篇插图随笔
 
-关于瑞士施维茨州 Stoos 山脊徒步线（Gratwanderweg Stoos，827 号步道：Klingenstock → Fronalpstock）的自包含长篇插图网络随笔。乘、走、降、望四幅风景注释图按 OpenStreetMap 的步道几何、SwissALTI3D 与 EU-DEM 高程绘制；内含可拖动的海拔剖面、一段航拍视频和 8 张 Wikimedia Commons 照片。
+关于瑞士施维茨州施托斯山脊徒步线（Stoos Gratwanderung：Klingenstock 1,935 m → Fronalpstock 1,922 m）的自包含长篇插图网络随笔，内含 6 幅交互式 SVG 插图、14 条正文侧边风景注释、施托斯缆车 110% 坡度自调平演示及弗罗纳尔普斯托克 360° 十湖全景标尺。
 
 在线阅读：https://yx-style.github.io/stoos-ridge-essay/
-
-数据截至 2026 年 12 月 3 日。步道当前关闭（安全设施已拆除），每年约 6 月初到 11 月初开放。
